@@ -6,3 +6,6 @@
 *.translation
 *.csv
 *.xml
+
+*.tmp
+*.xls
