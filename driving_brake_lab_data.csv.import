@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bgaana60u8r8x"
+
+[deps]
+
+files=["res://driving_brake_lab_data.時間.translation", "res://driving_brake_lab_data.受測者.translation", "res://driving_brake_lab_data.實驗模式.translation", "res://driving_brake_lab_data.對向條件.translation", "res://driving_brake_lab_data.決策判定.translation", "res://driving_brake_lab_data.情境代號.translation", "res://driving_brake_lab_data.情境名稱.translation", "res://driving_brake_lab_data.時速(km/h).translation", "res://driving_brake_lab_data.侵入啟動距離(m).translation", "res://driving_brake_lab_data.煞車RT(ms).translation", "res://driving_brake_lab_data.確認E.translation", "res://driving_brake_lab_data.後車距離(m).translation", "res://driving_brake_lab_data.追撞.translation", "res://driving_brake_lab_data.碰撞速差(km/h).translation", "res://driving_brake_lab_data.車損(%).translation", "res://driving_brake_lab_data.平均FPS.translation", "res://driving_brake_lab_data.巡航搶按.translation", "res://driving_brake_lab_data.過度煞車.translation", "res://driving_brake_lab_data.正確確認E.translation", "res://driving_brake_lab_data.漏按E.translation", "res://driving_brake_lab_data.漏煞次數.translation", "res://driving_brake_lab_data.疲勞評分.translation", "res://driving_brake_lab_data.壓力評分.translation"]
+
+source_file="res://driving_brake_lab_data.csv"
+dest_files=["res://driving_brake_lab_data.時間.translation", "res://driving_brake_lab_data.受測者.translation", "res://driving_brake_lab_data.實驗模式.translation", "res://driving_brake_lab_data.對向條件.translation", "res://driving_brake_lab_data.決策判定.translation", "res://driving_brake_lab_data.情境代號.translation", "res://driving_brake_lab_data.情境名稱.translation", "res://driving_brake_lab_data.時速(km/h).translation", "res://driving_brake_lab_data.侵入啟動距離(m).translation", "res://driving_brake_lab_data.煞車RT(ms).translation", "res://driving_brake_lab_data.確認E.translation", "res://driving_brake_lab_data.後車距離(m).translation", "res://driving_brake_lab_data.追撞.translation", "res://driving_brake_lab_data.碰撞速差(km/h).translation", "res://driving_brake_lab_data.車損(%).translation", "res://driving_brake_lab_data.平均FPS.translation", "res://driving_brake_lab_data.巡航搶按.translation", "res://driving_brake_lab_data.過度煞車.translation", "res://driving_brake_lab_data.正確確認E.translation", "res://driving_brake_lab_data.漏按E.translation", "res://driving_brake_lab_data.漏煞次數.translation", "res://driving_brake_lab_data.疲勞評分.translation", "res://driving_brake_lab_data.壓力評分.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
